@@ -12,6 +12,16 @@ Building and evaluating language models, computer vision pipelines, and reliable
 
 </div>
 
+<picture>
+  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/map-graph?username=bhuvzzs24-spec&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F228474568%3Fv%3D4&mode=light&v=2026-11-11" />
+  <img src="https://www.gitskins.com/api/section/map-graph?username=bhuvzzs24-spec&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F228474568%3Fv%3D4&mode=dark&v=2026-11-11" width="100%" alt="A map of Bhuvanashree's projects" />
+</picture>
+
+<picture>
+  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/map-legend?username=bhuvzzs24-spec&mode=light&v=2026-11-11" />
+  <img src="https://www.gitskins.com/api/section/map-legend?username=bhuvzzs24-spec&mode=dark&v=2026-11-11" width="100%" alt="Languages on the map" />
+</picture>
+
 ---
 
 ## Selected projects
@@ -39,6 +49,15 @@ Building and evaluating language models, computer vision pipelines, and reliable
 - **AI systems:** GPT-style language models, RAG, embeddings, retrieval benchmarking
 - **Software engineering:** FastAPI, Flask, TypeScript, JavaScript, Git, automated testing
 - **Data:** SQLite, RDF, JSON-LD, Turtle
+
+## Contribution activity
+
+<picture>
+  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/atlas-log?username=bhuvzzs24-spec&mode=light&v=2026-11-11" />
+  <img src="https://www.gitskins.com/api/section/atlas-log?username=bhuvzzs24-spec&mode=dark&v=2026-11-11" width="100%" alt="The last 26 weeks of contributions, the streak and the year" />
+</picture>
+
+<sub>Project Map · drawn from my public repositories · made with <a href="https://www.gitskins.com/readme-generator">GitSkins</a></sub>
 
 ## Focus areas
 
