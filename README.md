@@ -1,10 +1,10 @@
 <div align="center">
 
-# Bhuvanashree's Neural Lab
+# Bhuv Dev Studio
 
 **B.Tech CSE (AI & ML) · PES University · Bengaluru**
 
-<img src="https://github.com/user-attachments/assets/bcb364c7-96d6-4658-8d4a-524afd115c77" width="880" alt="Pixel-art illustration of my own study setup, with a neural network on the monitor, books, pens and sticky notes" />
+<img src="./assets/bhuv-studio-animated.svg" width="880" alt="Animated pixel-art illustration of my workspace with moving code, pulsing neural nodes, ambient lighting and coffee steam" />
 
 <img src="./assets/neural-lab.svg" width="880" alt="Learning, building, experimenting — Python, C, C++ and JavaScript" />
 
