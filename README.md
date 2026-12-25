@@ -35,12 +35,19 @@ I’m an AI & ML engineering student learning through coursework, programming pr
 
 ## Contribution activity
 
+<img src="./assets/contribution-snake.svg" width="880" alt="Animated snake across my real public contribution history, snapshot 25 Dec 2026" />
+
+<details>
+<summary>Live activity chart</summary>
+
 <picture>
   <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/atlas-log?username=bhuvzzs24-spec&mode=light&v=2026-11-11" />
   <img src="https://www.gitskins.com/api/section/atlas-log?username=bhuvzzs24-spec&mode=dark&v=2026-11-11" width="880" alt="Recent GitHub contribution activity" />
 </picture>
 
-<sub>Contribution visualization via <a href="https://www.gitskins.com/readme-generator">GitSkins</a>.</sub>
+<sub>Live contribution visualization via <a href="https://www.gitskins.com/readme-generator">GitSkins</a>.</sub>
+
+</details>
 
 ---
 
