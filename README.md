@@ -1,74 +1,51 @@
 <div align="center">
 
-# Bhuvanashree Sathish
+# Bhuvanashree's Neural Lab
 
-**AI/ML Engineering · Applied AI · Software Systems**
+**B.Tech CSE (AI & ML) · PES University · Bengaluru**
 
-PES University | Bengaluru, India
+<img src="https://github.com/user-attachments/assets/bcb364c7-96d6-4658-8d4a-524afd115c77" width="880" alt="Pixel-art illustration of my own study setup, with a neural network on the monitor, books, pens and sticky notes" />
 
-Building and evaluating language models, computer vision pipelines, and reliable software systems.
+<img src="./assets/neural-lab.svg" width="880" alt="Learning, building, experimenting — Python, C, C++ and JavaScript" />
 
-[Explore my projects](#selected-projects) · [Technical evidence](#technical-evidence) · [GitHub activity](https://github.com/bhuvzzs24-spec?tab=overview)
+[Projects](#projects) · [GitHub activity](#contribution-activity) · [LinkedIn](https://www.linkedin.com/in/bhuvanashree-s-102a71371/)
 
 </div>
 
-<picture>
-  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/map-graph?username=bhuvzzs24-spec&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F228474568%3Fv%3D4&mode=light&v=2026-11-11" />
-  <img src="https://www.gitskins.com/api/section/map-graph?username=bhuvzzs24-spec&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F228474568%3Fv%3D4&mode=dark&v=2026-11-11" width="100%" alt="A map of Bhuvanashree's projects" />
-</picture>
+I’m an AI & ML engineering student learning through coursework, programming practice and hands-on projects. This is where I share what I build and explore.
 
-<picture>
-  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/map-legend?username=bhuvzzs24-spec&mode=light&v=2026-11-11" />
-  <img src="https://www.gitskins.com/api/section/map-legend?username=bhuvzzs24-spec&mode=dark&v=2026-11-11" width="100%" alt="Languages on the map" />
-</picture>
+## Projects
 
----
-
-## Selected projects
-
-| Project | What it does |
+| <img width="400" height="1" alt=""> Storybench-MiniGPT | <img width="400" height="1" alt=""> SAFE-Drive |
 | :--- | :--- |
-| [**Storybench-MiniGPT**](https://github.com/bhuvzzs24-spec/Storybench-MiniGPT) | Local short-fiction language model with reproducible training, pretrained vs. fine-tuned comparison, and benchmarks. |
-| [**SAFE-Drive**](https://github.com/bhuvzzs24-spec/SAFE-Drive) | Traffic-video analysis with YOLO-based detection, vehicle tracking, calibrated speed estimation, and a review dashboard. |
-| [**Raid Replay — IEEE Hackathon**](https://github.com/bhuvzzs24-spec/IEEE-Hackathon-Raid-Replay) | Lossless bidirectional conversion between kabaddi raid JSON and IPTC Sport Schema RDF, with interactive replay. |
-| [**RAGLab AI**](https://github.com/bhuvzzs24-spec/RAGLab-AI) | Benchmarking platform for chunking, embeddings, retrieval quality, and performance. |
-| [**FailureLab X**](https://github.com/bhuvzzs24-spec/failurelab-x) | Software reliability platform exploring fault injection, failure reproduction, causal analysis, and repair verification. |
-| [**PathSnap**](https://github.com/bhuvzzs24-spec/PathSnap_Ml-hackathon_58) | GPS route reconstruction using machine learning and HMM/Viterbi, with FastAPI and an interactive map. |
+| Exploring GPT-style language models through a short-fiction modeling project. | A computer vision prototype exploring helmet compliance and traffic monitoring. |
+| [Explore the repository](https://github.com/bhuvzzs24-spec/Storybench-MiniGPT) | [Explore the repository](https://github.com/bhuvzzs24-spec/SAFE-Drive) |
 
-## Technical evidence
+**Team project:** [Raid Replay](https://github.com/bhuvzzs24-spec/IEEE-Hackathon-Raid-Replay) — converting kabaddi data between JSON and the IPTC Sport Schema.
 
-| Project | Recorded development result |
-| :--- | :--- |
-| Raid Replay | **147 tests passed, 2 skipped** in a recorded development run; round-trip comparison also returned zero differences on a test fixture. |
-| SAFE-Drive | **31 tests passed** in a recorded development run; includes persisted events and reviewer decisions. Real-world detection still requires representative video and model evaluation. |
-| Crowd Whisperers / Hackoween | **Top 7** team finish; contributed to the computer vision pipeline for person detection, pose estimation, and face blurring. [Team project](https://github.com/Nishkal00/Poltergiest-). |
+[See all repositories →](https://github.com/bhuvzzs24-spec?tab=repositories)
 
-## Technical toolkit
+<details>
+<summary>Project notes and recorded test results</summary>
 
-- **ML & vision:** Python, PyTorch, YOLO, OpenCV, model evaluation
-- **AI systems:** GPT-style language models, RAG, embeddings, retrieval benchmarking
-- **Software engineering:** FastAPI, Flask, TypeScript, JavaScript, Git, automated testing
-- **Data:** SQLite, RDF, JSON-LD, Turtle
+- SAFE-Drive: 31 passing automated tests in a recorded development run. Real-world video and calibration validation remain to be completed.
+- Raid Replay: 147 passing tests, 2 skipped in a recorded development run; the project is a team effort.
+
+</details>
 
 ## Contribution activity
 
 <picture>
   <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/atlas-log?username=bhuvzzs24-spec&mode=light&v=2026-11-11" />
-  <img src="https://www.gitskins.com/api/section/atlas-log?username=bhuvzzs24-spec&mode=dark&v=2026-11-11" width="100%" alt="The last 26 weeks of contributions, the streak and the year" />
+  <img src="https://www.gitskins.com/api/section/atlas-log?username=bhuvzzs24-spec&mode=dark&v=2026-11-11" width="880" alt="Recent GitHub contribution activity" />
 </picture>
 
-<sub>Project Map · drawn from my public repositories · made with <a href="https://www.gitskins.com/readme-generator">GitSkins</a></sub>
-
-## Focus areas
-
-Model evaluation and reproducibility · Applied computer vision · Retrieval systems · Software reliability
-
-Open to AI/ML engineering, research, and software development internships.
+<sub>Contribution visualization via <a href="https://www.gitskins.com/readme-generator">GitSkins</a>.</sub>
 
 ---
 
 <div align="center">
 
-**Build it. Test it. Make the results reproducible.**
+Open to internship and learning opportunities.
 
 </div>
