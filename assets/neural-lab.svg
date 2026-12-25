@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="112" viewBox="0 0 880 112" role="img" aria-label="Learning, building, experimenting; Python, C, C++, JavaScript">
+  <defs>
+    <linearGradient id="bg" x2="1" y2="1"><stop stop-color="#11162a"/><stop offset="1" stop-color="#231a36"/></linearGradient>
+    <linearGradient id="edge"><stop stop-color="#9d84ff"/><stop offset="1" stop-color="#51d7cb"/></linearGradient>
+    <clipPath id="typing"><rect x="0" y="0" width="450" height="36"><animate attributeName="width" values="0;450;450" keyTimes="0;0.54;1" dur="5s" repeatCount="indefinite"/></rect></clipPath>
+  </defs>
+  <rect x="1" y="1" width="878" height="110" rx="12" fill="url(#bg)" stroke="url(#edge)" stroke-opacity=".75"/>
+  <g transform="translate(261 18)" clip-path="url(#typing)">
+    <text x="0" y="22" fill="#d7caff" font-family="ui-monospace,SFMono-Regular,Consolas,monospace" font-size="18" font-weight="600">Learning · Building · Experimenting</text>
+  </g>
+  <g font-family="system-ui, sans-serif" font-size="13" font-weight="600">
+    <g transform="translate(147 63)"><rect width="133" height="31" rx="7" fill="#202c46" stroke="#455d8d"/><rect x="9" y="7" width="17" height="17" rx="4" fill="#79b6ed"/><text x="17.5" y="19.3" font-size="10" text-anchor="middle" fill="#10213a">Py</text><text x="35" y="20" fill="#d3e7fb">Python</text></g>
+    <g transform="translate(290 63)"><rect width="133" height="31" rx="7" fill="#202c46" stroke="#455d8d"/><rect x="9" y="7" width="17" height="17" rx="4" fill="#a99afd"/><text x="17.5" y="19.3" font-size="10" text-anchor="middle" fill="#1a1638">C</text><text x="35" y="20" fill="#e5dcff">C</text></g>
+    <g transform="translate(433 63)"><rect width="133" height="31" rx="7" fill="#202c46" stroke="#455d8d"/><rect x="9" y="7" width="17" height="17" rx="4" fill="#a99afd"/><text x="17.5" y="19.3" font-size="9" text-anchor="middle" fill="#1a1638">C+</text><text x="35" y="20" fill="#e5dcff">C++</text></g>
+    <g transform="translate(576 63)"><rect width="157" height="31" rx="7" fill="#202c46" stroke="#455d8d"/><rect x="9" y="7" width="17" height="17" rx="4" fill="#eac97a"/><text x="17.5" y="19.3" font-size="9" text-anchor="middle" fill="#201b11">JS</text><text x="35" y="20" fill="#f5e5b8">JavaScript</text></g>
+  </g>
+</svg>
